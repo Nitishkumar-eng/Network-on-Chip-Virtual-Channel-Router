@@ -1,0 +1,61 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: y[1] (input port clocked by core)
+Endpoint: alternate (output port clocked by core)
+Path Group: core
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.50000    0.50000 v input external delay
+   0.00000    0.50000 v y[1] (in)
+   0.07519    0.57519 ^ _24573_/ZN (INV_X1)
+   0.08456    0.65975 ^ _12753_/Z (CLKBUF_X1)
+   0.05245    0.71220 v _13545_/ZN (OAI22_X1)
+   0.04395    0.75615 v _13549_/ZN (AND3_X1)
+   0.06094    0.81709 ^ _13551_/ZN (OAI221_X1)
+   0.03686    0.85394 v _13555_/ZN (OAI22_X1)
+   0.04184    0.89578 v _13572_/ZN (AND3_X1)
+   0.21331    1.10909 ^ _13574_/ZN (NOR4_X1)
+   0.07239    1.18148 v _13575_/ZN (OAI21_X1)
+   0.08849    1.26997 ^ _13624_/ZN (OAI33_X1)
+   0.01941    1.28939 v _13627_/ZN (NOR3_X1)
+   0.03928    1.32867 v _13628_/ZN (AND3_X1)
+   0.06284    1.39151 ^ _13629_/ZN (OAI211_X1)
+   0.07656    1.46806 ^ _13630_/Z (BUF_X1)
+   0.03412    1.50218 v _14059_/ZN (OAI33_X1)
+   0.04850    1.55068 v _14060_/Z (BUF_X1)
+   0.26292    1.81360 ^ _14068_/ZN (NOR4_X1)
+   0.03753    1.85113 v _14069_/ZN (AOI22_X1)
+   0.03912    1.89025 ^ _14076_/ZN (OAI221_X1)
+   0.01913    1.90938 v _14079_/ZN (AOI21_X1)
+   0.02946    1.93884 ^ _14080_/ZN (NAND4_X1)
+   0.04639    1.98523 v _14100_/ZN (OAI211_X1)
+   0.24027    2.22550 ^ _14156_/ZN (NOR4_X1)
+   0.08094    2.30644 ^ _14157_/Z (BUF_X1)
+   0.07436    2.38080 ^ _17721_/Z (BUF_X1)
+   0.07807    2.45887 ^ _18043_/Z (BUF_X1)
+   0.03808    2.49695 v _19905_/ZN (OAI211_X1)
+   0.03306    2.53000 ^ _20089_/ZN (NAND4_X1)
+   0.00000    2.53001 ^ alternate (out)
+              2.53001   data arrival time
+
+  10.00000   10.00000   clock core (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+  -0.10000    9.90000   clock uncertainty
+   0.00000    9.90000   clock reconvergence pessimism
+  -0.50000    9.40000   output external delay
+              9.40000   data required time
+---------------------------------------------------------------
+              9.40000   data required time
+             -2.53001   data arrival time
+---------------------------------------------------------------
+              6.86999   slack (MET)
+
+

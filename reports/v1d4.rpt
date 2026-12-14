@@ -1,0 +1,53 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: y[1] (input port clocked by core)
+Endpoint: give[2] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.50000    0.50000 ^ input external delay
+   0.00000    0.50000 ^ y[1] (in)
+   0.03627    0.53627 v _07929_/ZN (INV_X1)
+   0.08118    0.61745 v _07930_/Z (CLKBUF_X1)
+   0.07291    0.69037 ^ _08209_/ZN (OAI22_X1)
+   0.03066    0.72102 v _08214_/ZN (AOI22_X1)
+   0.14188    0.86290 ^ _08219_/ZN (NOR4_X1)
+   0.03467    0.89757 v _08316_/ZN (NAND3_X1)
+   0.13366    1.03123 ^ _08318_/ZN (AOI22_X1)
+   0.03289    1.06412 v _08335_/ZN (NOR3_X1)
+   0.07068    1.13481 ^ _08348_/ZN (AOI222_X1)
+   0.03551    1.17032 v _08349_/ZN (NAND4_X1)
+   0.14305    1.31337 ^ _08350_/ZN (OAI33_X1)
+   0.07201    1.38538 ^ _08571_/Z (BUF_X1)
+   0.05277    1.43815 ^ _09583_/ZN (AND3_X1)
+   0.01455    1.45270 v _09585_/ZN (OAI21_X1)
+   0.18107    1.63377 ^ _09586_/ZN (AOI221_X1)
+   0.01055    1.64432 v _09677_/ZN (NOR3_X1)
+   0.11543    1.75974 v _09679_/ZN (OR4_X1)
+   0.08581    1.84555 v _09689_/ZN (OR4_X1)
+   0.21423    2.05978 ^ _09701_/ZN (NOR4_X1)
+   0.05323    2.11301 v _09702_/ZN (INV_X1)
+   0.00000    2.11301 v give[2] (out)
+              2.11301   data arrival time
+
+  10.00000   10.00000   clock core (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+  -0.10000    9.90000   clock uncertainty
+   0.00000    9.90000   clock reconvergence pessimism
+  -0.50000    9.40000   output external delay
+              9.40000   data required time
+---------------------------------------------------------------
+              9.40000   data required time
+             -2.11301   data arrival time
+---------------------------------------------------------------
+              7.28699   slack (MET)
+
+

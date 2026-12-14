@@ -1,0 +1,63 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: y[1] (input port clocked by core)
+Endpoint: give[2] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.50000    0.50000 v input external delay
+   0.00000    0.50000 v y[1] (in)
+   0.05633    0.55633 ^ _21341_/ZN (INV_X1)
+   0.07169    0.62802 ^ _21342_/Z (BUF_X1)
+   0.07369    0.70171 ^ _21367_/Z (BUF_X1)
+   0.06402    0.76573 v _22162_/ZN (OAI22_X1)
+   0.04878    0.81451 v _22201_/ZN (AND3_X1)
+   0.08917    0.90368 ^ _22202_/ZN (OAI33_X1)
+   0.06028    0.96396 ^ _22203_/ZN (AND3_X1)
+   0.01606    0.98002 v _22205_/ZN (OAI21_X1)
+   0.12219    1.10220 ^ _22212_/ZN (AOI22_X1)
+   0.07672    1.17892 v _22219_/ZN (OAI21_X1)
+   0.03766    1.21658 ^ _22289_/ZN (OAI211_X1)
+   0.02341    1.23999 v _22291_/ZN (AOI22_X1)
+   0.05078    1.29077 ^ _22292_/ZN (OAI22_X1)
+   0.04313    1.33390 v _22293_/ZN (OAI211_X1)
+   0.08404    1.41794 v _23175_/Z (CLKBUF_X1)
+   0.27472    1.69266 ^ _23306_/ZN (NOR4_X1)
+   0.07121    1.76387 ^ _23318_/ZN (OR4_X1)
+   0.03040    1.79427 ^ _23343_/ZN (OR2_X1)
+   0.06597    1.86024 ^ _23344_/Z (BUF_X1)
+   0.04394    1.90418 v _23345_/ZN (OAI222_X1)
+   0.04108    1.94526 ^ _23354_/ZN (NOR3_X1)
+   0.03694    1.98220 v _23362_/ZN (OAI211_X1)
+   0.10017    2.08237 ^ _23363_/ZN (NOR3_X1)
+   0.05072    2.13309 v _24780_/ZN (NOR4_X1)
+   0.05847    2.19156 ^ _25003_/ZN (AOI22_X1)
+   0.03367    2.22522 v _25005_/ZN (OAI221_X1)
+   0.11602    2.34124 v _25017_/ZN (OR4_X1)
+   0.12882    2.47006 ^ _25031_/ZN (AOI211_X1)
+   0.08061    2.55067 ^ _25032_/Z (BUF_X1)
+   0.02483    2.57550 v _25033_/ZN (INV_X1)
+   0.00000    2.57550 v give[2] (out)
+              2.57550   data arrival time
+
+  10.00000   10.00000   clock core (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+  -0.10000    9.90000   clock uncertainty
+   0.00000    9.90000   clock reconvergence pessimism
+  -0.50000    9.40000   output external delay
+              9.40000   data required time
+---------------------------------------------------------------
+              9.40000   data required time
+             -2.57550   data arrival time
+---------------------------------------------------------------
+              6.82450   slack (MET)
+
+
