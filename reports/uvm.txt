@@ -1,0 +1,8 @@
+GitHub Actions 49244211015 | Normal run
+UVM_INFO tb/uvm.sv(104) @ 15040000: uvm_test_top [TOTAL] packets=160 flits=720 stalls=291
+UVM_ERROR :    0
+UVM_FATAL :    0
+
+Negative control | Deliberate VC mismatch
+UVM_INFO tb/uvm.sv(104) @ 15040000: uvm_test_top [TOTAL] packets=160 flits=720 stalls=291
+UVM_ERROR tb/uvm.sv(31) @ 95000: uvm_test_top.sb [DELIVERY] tag=2 seq=1

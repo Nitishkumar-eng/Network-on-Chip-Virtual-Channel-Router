@@ -1,0 +1,8 @@
+2x2 XY: 12 paths, 8 channels, 4 dependencies, acyclic
+2x2 west-first: 14 paths, 8 channels, 6 dependencies, acyclic
+4x4 XY: 240 paths, 48 channels, 68 dependencies, acyclic
+4x4 west-first: 492 paths, 48 channels, 86 dependencies, acyclic
+Ordered XY: 384 packets, 1728 flits, no overtakes, loss, duplicates or intra-packet errors
+Rejected injected loss error
+Rejected injected duplicate error
+Rejected injected order error
