@@ -1,11 +1,13 @@
-# Network-on-Chip router with virtual channels
+# ![Network-on-Chip router with virtual channels · 122,632 packets delivered](docs/overview.svg)
 
-[![Mesh verification and physical design](https://github.com/Nitishkumar-eng/Network-on-Chip-Virtual-Channel-Router/actions/workflows/noc.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/Network-on-Chip-Virtual-Channel-Router/actions/workflows/noc.yml)
-[![License MIT](https://img.shields.io/badge/license-MIT-247778)](LICENSE)
+[![Mesh verification and physical design](https://github.com/Nitishkumar-eng/Network-on-Chip-Virtual-Channel-Router/actions/workflows/noc.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/Network-on-Chip-Virtual-Channel-Router/actions/workflows/noc.yml) [![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
+
+**[When does adaptive routing increase latency?](#traffic-measurements)**  
+[Router](#router-architecture) · [Run locally](#reproduce) · [Engineering portfolio](https://github.com/Nitishkumar-eng)
 
 A synthesizable SystemVerilog wormhole router connects 4 or 16 endpoints in a square mesh. It supports one or two virtual channels (VCs) per port, credit flow control and two minimal routing policies. The same RTL drives traffic simulation, UVM verification and single-router physical design.
 
-**Key result** — At 0.15 offered packets per source per cycle on the 4×4 uniform XY trace, adding a second four-slot VC raised delivered throughput by **9.6%**. It also nearly doubled mapped cell area. Adaptive routing helped some hotspot cases and increased latency under heavy uniform traffic.
+At 0.15 offered packets per source per cycle on the 4×4 uniform XY trace, adding a second four-slot VC raised delivered throughput by **9.6%**. It also nearly doubled mapped cell area. Adaptive routing helped some hotspot cases and increased latency under heavy uniform traffic.
 
 [RTL](rtl/mesh.sv) · [64 measured cases](reports/results.csv) · [Area and timing](reports/ppa.csv) · [Passing workflow and artifacts](https://github.com/Nitishkumar-eng/Network-on-Chip-Virtual-Channel-Router/actions/runs/49244211015)
 
